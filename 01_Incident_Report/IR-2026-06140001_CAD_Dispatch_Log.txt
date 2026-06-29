@@ -1,0 +1,88 @@
+DISCLAIMER: This is entirely fictional content created for DFIR and cybersecurity training purposes only.
+
+================================================================================
+LAKESHORE CITY POLICE DEPARTMENT
+COMPUTER-AIDED DISPATCH SYSTEM — INCIDENT REPORT
+================================================================================
+CAD INCIDENT NUMBER : CAD-20260614-0847
+REPORT NUMBER       : IR-2026-06140001
+INCIDENT TYPE       : DEATH INVESTIGATION — SUSPICIOUS
+PRIORITY            : 1 — EMERGENCY
+DATE                : 2026-06-14 (Sunday)
+TIME CALL RECEIVED  : 22:31:07 IST
+TIME DISPATCHED     : 22:31:52 IST
+TIME FIRST UNIT     : 22:47:18 IST
+SCENE ADDRESS       : FLAT 7C, MERIDIAN HEIGHTS, 88 CROSSWIND AVENUE, LAKESHORE CITY
+CROSS STREET        : CROSSWIND AVENUE / SECTOR 14 MAIN ROAD
+DISTRICT            : NORTH DISTRICT — SECTOR 14
+BEAT                : BEAT 14-C
+================================================================================
+
+CALLER INFORMATION
+------------------
+Caller Name    : Fernandes, Daniel (Male)
+Caller Phone   : +91 97001 44823
+Relation       : Neighbour — Flat 7D (same floor)
+Call Duration  : 4 minutes 12 seconds
+Call Recorded  : YES — Audio ref: CAD-REC-20260614-0847
+
+CALLER STATEMENT (Dispatcher Summary):
+Caller states he heard "very loud argument" from Flat 7C at approximately 22:00–22:10.
+States argument was male voices, at least two people. Heard what sounded like "something
+heavy falling or breaking" around 22:15. States it then went quiet. Caller knocked on
+door of 7C at approximately 22:25 — no answer. Could see light under door. Noticed door
+was "not fully shut — slightly open." Pushed open, saw male subject on floor, unresponsive.
+Did not enter room. Immediately called police.
+
+DISPATCH NOTES:
+22:31:07 - Call received
+22:31:52 - Units 14-C1 (PC Pradeep Kumar, Badge PD-2241) and 14-C2 (PC Sneha Ahuja, Badge PD-2268) dispatched
+22:31:55 - Ambulance (LCEMS Unit 7) dispatched
+22:35:10 - Supervisor (SI Ramesh Nair, Badge PD-1102) en route
+22:47:18 - Unit 14-C1 arrives scene
+22:47:55 - Unit 14-C2 arrives scene
+22:49:00 - Unit 14-C1: "Adult male, supine, unresponsive, no visible breathing. Requesting medical immediately."
+22:51:30 - LCEMS Unit 7 arrives
+22:53:00 - LCEMS: "Patient pronounced deceased at scene. Apparent trauma. Requesting CID and CSI."
+22:53:15 - Scene secured. Caller (Fernandes) being held for interview.
+22:54:00 - CID Detective Unit dispatched — Det. Inspector Pooja Iyer (Badge PD-0741)
+23:00:00 - CSI Unit dispatched — Sr. CSI Kiran Mehta (Badge CSI-0031)
+23:10:00 - SI Ramesh Nair arrives scene
+23:25:00 - Det. Insp. Iyer arrives scene
+23:45:00 - CSI unit arrives, scene processing begins
+
+================================================================================
+SCENE CONDITION ON ARRIVAL (PC Pradeep Kumar — First Responder)
+================================================================================
+Time of arrival: 22:47:18
+Weather: Clear, 26°C
+Lighting: Building corridor lighting functional. Flat 7C interior lights on.
+Door: Ajar — approximately 15cm open. No visible damage to door frame or lock.
+Subject: Adult male, approximately 30–40 years, found supine on living room floor.
+         Subject not breathing. No visible pulse. Body partially between coffee table
+         and sofa. Significant blood pooling beneath torso.
+Disturbance: Living room items partially displaced — cushions on floor, one lamp
+             knocked over (not broken). Kitchen door open. Bedroom door closed.
+Other persons: None in flat. Caller (Daniel Fernandes) in hallway outside 7D.
+Actions taken: Scene preserved. No items touched. Cordon established at stairwell.
+               Ambulance directed to body. No CPR — patient clearly deceased
+               (rigor beginning, body temperature cool to touch per LCEMS paramedic).
+
+================================================================================
+VICTIM (PRELIMINARY — UNCONFIRMED PENDING FORMAL ID)
+================================================================================
+Name (from building records) : MEHROTRA, SIDDHARTH
+Age (from building records)  : 31
+Flat                         : 7C, Meridian Heights, 88 Crosswind Avenue
+Occupation (building records): Software Architect — CloudNine Systems Pvt. Ltd.
+Identification               : PENDING formal identification
+
+================================================================================
+CASE ASSIGNED TO
+================================================================================
+Investigating Officer : Det. Inspector Pooja Iyer (Badge PD-0741)
+Case Status           : ACTIVE — HOMICIDE INVESTIGATION
+CID Case Number       : CID-2026-0614-001
+================================================================================
+
+END OF INCIDENT REPORT — IR-2026-06140001

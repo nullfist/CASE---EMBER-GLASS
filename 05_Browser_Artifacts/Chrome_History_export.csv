@@ -1,0 +1,62 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+Chrome History SQLite export — simulated output from victim's laptop (EV-2026-0614-0011)
+Tool: hindsight, DB Browser for SQLite, or BrowsingHistoryView
+Database: C:\Users\Siddharth\AppData\Local\Google\Chrome\User Data\Default\History
+
+-- TABLE: urls
+id,url,title,visit_count,typed_count,last_visit_time,hidden
+1,https://mail.google.com/mail/u/0/,Gmail - Inbox,245,12,2026-06-14 19:18:22,0
+2,https://www.cloudninesystems.io/internal/dashboard,CloudNine Internal Dashboard,89,8,2026-06-14 18:55:10,0
+3,https://app.slack.com/client/T01ABCDEF/C01GHIJKL,Slack - #engineering,312,0,2026-06-14 17:50:33,0
+4,https://github.com/cloudnine-internal/payroll-service,GitHub - payroll-service (private),44,5,2026-06-14 14:45:20,0
+5,https://etherscan.io/address/0x3C44cDdDb6a900fa2b585dd299e03d12FA4293BC,Etherscan - Address 0x3C44...,12,3,2026-06-14 19:10:05,0
+6,https://etherscan.io/tx/0x4f5e6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f,Etherscan - Transaction,8,2,2026-06-14 19:12:15,0
+7,https://etherscan.io/address/0x9f7bC3D4e5F6a7B8C9d0E1F2a3B4C5D6E7F8a9B,Etherscan - Address 0x9f7b...,5,1,2026-06-14 19:14:00,0
+8,https://www.google.com/search?q=how+to+report+financial+fraud+internally,Google Search,2,2,2026-06-14 18:30:00,0
+9,https://www.google.com/search?q=whistleblower+protection+india+law,Google Search,3,3,2026-06-14 18:32:15,0
+10,https://www.google.com/search?q=SEBI+complaint+process,Google Search,2,2,2026-06-14 18:34:00,0
+11,https://scores.sebi.gov.in/,SEBI SCORES - Complaint,1,1,2026-06-14 18:36:00,0
+12,https://www.google.com/search?q=can+employer+access+personal+encrypted+USB,Google Search,1,1,2026-06-14 15:00:00,0
+13,https://www.google.com/search?q=best+encrypted+USB+drives,Google Search,1,1,2026-06-14 15:02:00,0
+14,https://www.amazon.in/s?k=encrypted+usb+drive,Amazon - encrypted usb drive,1,0,2026-06-14 15:04:00,0
+15,https://www.reddit.com/r/india/comments/xyz123/whistleblower_got_fired_advice/,Reddit - whistleblower advice,3,0,2026-06-14 18:40:00,0
+16,https://onedrive.live.com/?id=root,Microsoft OneDrive,22,4,2026-06-14 19:16:30,0
+17,https://www.youtube.com/,YouTube,45,2,2026-06-14 17:00:00,0
+18,https://www.zomato.com/lakeshore-city,Zomato - Food Delivery,5,1,2026-06-14 18:50:00,0
+19,https://web.whatsapp.com/,WhatsApp Web,67,8,2026-06-14 19:00:00,0
+20,https://www.google.com/search?q=salary+diversion+evidence+how+to+document,Google Search,1,1,2026-06-14 16:15:00,0
+21,https://docs.google.com/spreadsheets/d/1A2B3C4D5E6F7G8H9I0J/edit,Google Sheets - Salary_Analysis_v3,8,2,2026-06-14 19:08:00,0
+22,https://www.icicibank.com/,ICICI Bank Internet Banking,4,2,2026-06-14 18:47:00,0
+
+-- TABLE: visits (selected - last 30 entries of the day)
+id,url_id,visit_time,from_visit,transition
+8901,1,2026-06-14 07:15:00,0,1
+8902,2,2026-06-14 09:05:30,8901,5
+8903,3,2026-06-14 09:06:00,0,1
+8904,4,2026-06-14 09:10:00,8903,2
+8905,12,2026-06-14 15:00:00,0,1
+8906,13,2026-06-14 15:02:00,8905,2
+8907,14,2026-06-14 15:04:00,8906,2
+8908,20,2026-06-14 16:15:00,0,1
+8909,4,2026-06-14 14:45:20,0,1
+8910,8,2026-06-14 18:30:00,0,1
+8911,9,2026-06-14 18:32:15,8910,2
+8912,10,2026-06-14 18:34:00,8911,2
+8913,11,2026-06-14 18:36:00,8912,3
+8914,15,2026-06-14 18:40:00,8913,2
+8915,22,2026-06-14 18:47:00,0,1
+8916,18,2026-06-14 18:50:00,0,1
+8917,19,2026-06-14 19:00:00,0,1
+8918,21,2026-06-14 19:08:00,0,1
+8919,5,2026-06-14 19:10:05,8918,2
+8920,6,2026-06-14 19:12:15,8919,3
+8921,7,2026-06-14 19:14:00,8920,3
+8922,16,2026-06-14 19:16:30,8921,1
+8923,1,2026-06-14 19:18:22,8922,1
+
+-- TABLE: downloads
+id,current_path,target_path,start_time,end_time,received_bytes,total_bytes,state,url_chain,mime_type
+1,C:\Users\Siddharth\Downloads\FR_Q1_Consolidated.xlsx,,2026-06-14 09:30:00,2026-06-14 09:30:12,102400,102400,1,https://docs.google.com/spreadsheets/export?format=xlsx,application/vnd.ms-excel
+2,C:\Users\Siddharth\Downloads\SEBI_complaint_form.pdf,,2026-06-14 18:38:00,2026-06-14 18:38:04,45230,45230,1,https://scores.sebi.gov.in/forms/complaint_form.pdf,application/pdf
+3,C:\Users\Siddharth\Downloads\whistleblower_act_india.pdf,,2026-06-14 18:42:00,2026-06-14 18:42:09,88192,88192,1,https://legislative.gov.in/sites/default/files/whistleblower.pdf,application/pdf
+4,C:\Users\Siddharth\Downloads\EncryptedUSB_setup.exe,,2026-06-14 15:10:00,2026-06-14 15:10:45,18432000,18432000,1,https://www.diskagent.com/download/da-encrypted-usb.exe,application/octet-stream

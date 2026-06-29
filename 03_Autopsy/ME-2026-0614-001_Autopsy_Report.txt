@@ -1,0 +1,154 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+
+================================================================================
+LAKESHORE CITY FORENSIC SERVICE
+AUTOPSY REPORT — PRELIMINARY AND FINAL
+================================================================================
+Case No.        : CID-2026-0614-001 / LCFS-2026-0614-ME-001
+Decedent        : MEHROTRA, SIDDHARTH
+DOB             : 1995-03-12
+Age             : 31 years
+Sex             : Male
+Race/Ethnicity  : South Asian
+Scene Address   : Flat 7C, Meridian Heights, 88 Crosswind Avenue, Lakeshore City
+Body Received   : 2026-06-15 03:40 IST
+Autopsy Date    : 2026-06-15 09:00 – 13:30 IST
+Pathologist     : Dr. Ananya Kapoor, MB BS, MD (Forensic Medicine)
+                  LCFS Mortuary Division
+Autopsy No.     : ME-2026-0614-001
+================================================================================
+
+SECTION A — IDENTIFICATION
+Decedent identified via Aadhaar card recovered from wallet (EV-2026-0614-0013).
+Fingerprint comparison against national database: MATCH — MEHROTRA, SIDDHARTH.
+Confirmed.
+
+SECTION B — SCENE FINDINGS (from attending ME notes, pre-transport)
+Body was supine on living room floor. Arms partially extended laterally. Head facing
+toward east wall. Eyes open, partially. Mouth slightly open. No ligature marks on neck.
+Blood pooling beneath torso, radius approximately 0.5m. Scene temperature: 26°C.
+
+SECTION C — EXTERNAL EXAMINATION
+
+Body: Well-nourished adult male. Height 175cm. Weight 72kg.
+
+Clothing: Grey polo shirt, dark blue chinos, white socks, no shoes present.
+
+Skin: Normal pigmentation. No tattoos. No surgical scars. Petechiae: absent.
+
+Rigor Mortis: Present — upper limbs moderate, lower limbs developing. Consistent with
+              post-mortem interval 2–5 hours at time of examination (03:40 IST).
+
+Livor Mortis: Fixed — posterior surface, purple-red, non-blanchable. Position consistent
+              with supine position at scene.
+
+Facial: No injuries. Mild petechiae conjunctivae, left eye only. Lip contusion — minor,
+        upper lip, right side — 1.0cm x 0.5cm bruise. Abrasion on right chin — 0.8cm.
+
+Hands: Defensive injuries present.
+  - Right hand: Linear abrasion across dorsal surface (index + middle fingers), 3cm.
+    Sub-nail material collected (EV-2026-0614-0017).
+  - Left hand: Contusion — dorsal surface, metacarpophalangeal area, 2cm x 1cm.
+    Sub-nail material collected (EV-2026-0614-0018).
+
+INCISED WOUNDS (Stab wounds):
+
+WOUND 1:
+  Location     : Left anterior chest, 4th intercostal space, mid-clavicular line
+  Shape        : Elliptical
+  Dimensions   : 2.8cm x 1.1cm
+  Depth        : 12.5cm (penetrating to pericardium — left ventricle)
+  Edges        : Clean, sharp. No bridging tissue.
+  Direction    : Perpendicular to skin surface, slight downward angle
+  Track        : Through left pectoral muscle → 4th rib (inferior margin nicked) →
+                  pericardium → left ventricle
+  Hemorrhage   : Extensive internal
+
+WOUND 2:
+  Location     : Left lateral chest, 6th intercostal space, anterior axillary line
+  Shape        : Elliptical
+  Dimensions   : 2.6cm x 0.9cm
+  Depth        : 9.0cm
+  Direction    : Slightly upward angle
+  Track        : Intercostal muscle → lower lobe left lung (lacerating)
+  Hemorrhage   : Hemothorax left — approximately 600mL
+
+WOUND 3:
+  Location     : Right chest, 3rd intercostal space, parasternal — 2cm right of sternum
+  Shape        : Elliptical
+  Dimensions   : 2.7cm x 1.0cm
+  Depth        : 8.5cm
+  Direction    : Slightly leftward angle
+  Track        : Through pectoral → intercostal → right lung (upper lobe, peripheral)
+  Hemorrhage   : Hemopneumothorax right — moderate
+
+SECTION D — INTERNAL EXAMINATION
+
+Brain    : 1,420g. No hemorrhage. No contusions.
+Heart    : 360g. Wound 1 laceration — left ventricle, 2.2cm tear, through-and-through.
+           Right coronary normal. Left coronary normal. Pericardial sac — hemorrhagic.
+Lungs    : Left: 520g — lower lobe laceration 4cm x 2cm, consistent with Wound 2.
+                         Hemothorax 600mL collected.
+           Right: 480g — upper lobe peripheral laceration 2cm x 1cm, Wound 3.
+Liver    : 1,520g. Normal. No injuries.
+Spleen   : 140g. Normal.
+Kidneys  : Right 155g, Left 150g. Normal.
+Stomach  : Contents approximately 200mL partially digested food material — rice, lentils,
+           vegetables. Estimated meal 2–4 hours before death.
+Intestine: Normal.
+Toxicology samples collected: Blood (cardiac), vitreous humor, bile, urine, gastric contents.
+
+SECTION E — TIME OF DEATH ESTIMATE
+
+Based on:
+- Rigor mortis pattern (moderate upper, developing lower)
+- Livor mortis (fixed, posterior)
+- Stomach contents (partial digestion — 2–4 hours pre-death)
+- Scene temperature (26°C ambient)
+- Rectal temperature at scene: 33.1°C at 23:30 IST
+
+Using Henssge nomogram: Estimated post-mortem interval at scene arrival (23:30) = 1–3 hours.
+
+ESTIMATED TIME OF DEATH (TOD): 2026-06-14 20:30 – 22:00 IST
+(Note: Narrowing subject to further analysis and correlation with other evidence)
+
+SECTION F — CAUSE AND MANNER OF DEATH
+
+CAUSE OF DEATH    : Exsanguination and cardiac tamponade due to sharp force injuries
+                    to the heart and bilateral lungs
+CONTRIBUTING      : Hemothorax
+MANNER OF DEATH   : HOMICIDE
+
+SECTION G — EVIDENCE COLLECTION AT AUTOPSY
+
+Item          EV Label        Description
+----------    -----------     -------------------------------------------
+Sub-nail R    EV-2026-0614-0017  Right hand sub-nail material
+Sub-nail L    EV-2026-0614-0018  Left hand sub-nail material
+Hair          EV-2026-0614-0019  2 hairs from right forearm
+Fiber         EV-2026-0614-0021  Blue synthetic fiber, shirt collar
+Clothing      EV-2026-0614-0022  Polo shirt
+Clothing      EV-2026-0614-0023  Dark blue chinos
+Blood std     ME-STD-001         Cardiac blood standard, 10mL
+Vitreous      ME-TOX-001         Vitreous humor, 2mL
+Urine         ME-TOX-002         Urine, 15mL
+Bile          ME-TOX-003         Bile, 5mL
+Gastric       ME-TOX-004         Gastric contents, 50mL
+
+SECTION H — WEAPON ASSESSMENT
+
+Wound characteristics consistent with a single-edged blade, approximately 2.5–3.0cm
+maximum width, length at least 12.5cm. Blade thickness estimated 2–4mm. Handle-guard
+impression: absent (no guard impact bruising). Blade consistent with kitchen/utility
+knife type.
+
+[EV-2026-0614-0001 — recovered knife submitted for comparison]
+
+================================================================================
+PATHOLOGIST CERTIFICATION
+Dr. Ananya Kapoor, MB BS, MD
+LCFS Forensic Pathology Division
+Date: 2026-06-15
+================================================================================
+
+END — ME-2026-0614-001

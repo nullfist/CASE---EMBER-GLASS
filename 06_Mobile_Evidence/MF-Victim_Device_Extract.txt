@@ -1,0 +1,79 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+Raw Mobile Evidence Export — SIM Card, Calls, SMS, WhatsApp & Location Logs
+Subject: Siddharth Mehrotra (Victim) | Device: Samsung Galaxy S24 Ultra (EV-2026-0614-0010)
+Timezone: IST (UTC+5:30)
+
+================================================================================
+SECTION 1 — DEVICE / SIM INFORMATION
+================================================================================
+Make/Model         : Samsung Galaxy S24 Ultra (SM-S928B/DS)
+OS Version         : Android 14 (One UI 6.1)
+IMEI 1             : 358 962 110 442 811
+IMEI 2             : 358 962 110 442 829
+SIM 1 Provider     : Jio (ICCID: 8991 4300 0211 5900 882)
+SIM 1 MSISDN       : +91 98402 11342 (Victim's Personal)
+SIM 2 Provider     : Airtel (ICCID: 8991 1020 0042 1199 441)
+SIM 2 MSISDN       : +91 97890 55122 (Victim's Business/Work)
+Accounts Sync      : siddharth.mehrotra95@gmail.com, s.mehrotra@cloudninesystems.io
+
+================================================================================
+SECTION 2 — CALL LOGS (2026-06-14)
+================================================================================
+Timestamp (IST),Type,Number,Contact Name,Duration,SIM Slot,Notes
+2026-06-14 09:30:15,Incoming,+91 98450 66231,Anand Verma (CEO),15m 45s,SIM 2,Discussed Q1 reports
+2026-06-14 11:15:22,Outgoing,+91 97001 44823,Daniel Fernandes,1m 08s,SIM 1,Asked to borrow a screwdriver
+2026-06-14 13:40:00,Incoming,+91 99620 44123,Vikram Sinha (COO),8m 12s,SIM 2,Tense discussion - noted by victim
+2026-06-14 15:45:00,Outgoing,+91 98402 99011,Priya (HR),3m 22s,SIM 2,Inquired about exit policy
+2026-06-14 17:30:10,Incoming,+91 99620 44123,Vikram Sinha (COO),4m 55s,SIM 2,Argument regarding internal audits
+2026-06-14 18:55:00,Outgoing,+91 98450 66231,Anand Verma (CEO),0s,SIM 2,Unanswered
+2026-06-14 19:30:45,Incoming,+91 99620 44123,Vikram Sinha (COO),1m 15s,SIM 2,Sinha stated he was coming over
+2026-06-14 20:05:00,Incoming,+91 90000 99887,UNKNOWN,0s,SIM 1,Missed call
+2026-06-14 20:12:30,Incoming,+91 90000 99887,UNKNOWN,0m 45s,SIM 1,Answered (Cell tower: MH-NORTH-07)
+2026-06-14 20:45:12,Incoming,+91 99620 44123,Vikram Sinha (COO),0s,SIM 2,Missed call
+2026-06-14 21:10:00,Incoming,+91 98450 66231,Anand Verma (CEO),0s,SIM 2,Missed call
+
+================================================================================
+SECTION 3 — SMS / RCS MESSAGES (2026-06-14)
+================================================================================
+Timestamp (IST),Direction,Number,Contact Name,Content,Status
+2026-06-14 09:10:12,Incoming,+91 98450 66231,Anand Verma (CEO),"Siddharth, did you finish compiling the payroll discrepancy spreadsheet?",Read
+2026-06-14 09:12:45,Outgoing,+91 98450 66231,Anand Verma (CEO),"Yes Anand. Almost done. I'll upload it to the secure drive shortly.",Sent
+2026-06-14 13:50:18,Incoming,+91 99620 44123,Vikram Sinha (COO),"We need to settle this audit stuff quietly. Don't go to Anand.",Read
+2026-06-14 13:52:00,Outgoing,+91 99620 44123,Vikram Sinha (COO),"I can't do that Vikram. The diversion amounts are too high. SEBI filings are compromised.",Sent
+2026-06-14 19:32:00,Incoming,+91 99620 44123,Vikram Sinha (COO),"I am on my way to your place. Keep the files open. Let's look at it together.",Read
+2026-06-14 19:35:12,Outgoing,+91 99620 44123,Vikram Sinha (COO),"I've backed up everything on a physical drive. See you shortly.",Sent
+2026-06-14 20:08:44,Incoming,+91 90000 99887,UNKNOWN,"Outside. Open the gate.",Read
+2026-06-14 21:30:15,Incoming,+91 97001 44823,Daniel Fernandes,"Hey Siddharth, you left your balcony lights on and the music is quite loud. Everything okay?",Unread
+
+================================================================================
+SECTION 4 — WHATSAPP CHAT EXTRACTS
+================================================================================
+[Thread: Vikram Sinha (COO) - +91 99620 44123]
+2026-06-14 10:15:30 - Vikram: "Did you send the Q1 drafts to the auditors yet?"
+2026-06-14 10:17:12 - Siddharth: "No, holding off. I found transactions to 'Apex Consulting' that have no invoices. Mapped to your wallet ID."
+2026-06-14 10:19:00 - Vikram: "It's standard operational expenses. Don't dig into it."
+2026-06-14 10:20:45 - Siddharth: "₹45 Lakhs is not standard, Vikram. That's payroll money diverted. I'm reporting it."
+2026-06-14 10:22:10 - Vikram: "Think about your career, Siddharth. Don't be a hero."
+
+[Thread: Dev Group (Internal)]
+2026-06-14 14:15:00 - Siddharth: "Can anyone check why my local repo permissions for the main payment gateway DB were changed? I'm getting access denied."
+2026-06-14 14:18:22 - Rohan (Dev): "Admin group locked down access at 13:00 today. Check with Vikram."
+
+================================================================================
+SECTION 5 — DEVICE WI-FI & LOCATION DATA (2026-06-14)
+================================================================================
+Wi-Fi SSID History:
+- SSID: Meridian_7C_5G | BSSID: A4:C3:F0:85:2D:12 | Connected: 2026-06-14 18:15:00 to 2026-06-14 22:50:00
+- SSID: CloudNine_Corp | BSSID: 00:1A:7D:DA:71:11 | Last Connected: 2026-06-13 19:30:00
+
+Location Pings (Google Location History):
+- 18:00 to 18:15: En route from Sector 14 Market to Meridian Heights
+- 18:15 to 22:47: Lat 12.9822, Lon 80.2561 (Flat 7C, Meridian Heights) [Confidence: 98%]
+
+================================================================================
+SECTION 6 — BLUETOOTH PAIRING HISTORY
+================================================================================
+Paired Devices:
+1. Siddharth_Buds2 | MAC: A2:3C:E0:4F:9A:12 | Connected: 2026-06-14 18:00:10 to 18:14:45
+2. MH_Apts_Access | MAC: 00:11:22:AA:BB:CC | Connected: 2026-06-14 18:14:55 (Entrance Gate)
+3. **Burner_BT** | MAC: D4:3A:2C:99:A1:EE | Last Paired: 2026-06-14 20:11:05 (Connected: 2026-06-14 20:11:10 to 20:12:00)

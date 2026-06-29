@@ -1,0 +1,40 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+Raw export simulating EvtxECmd CSV output — Security.evtx from victim's laptop (EV-2026-0614-0011)
+Hostname: SIDDHARTH-PC | Timezone: IST (UTC+5:30) | All times in IST
+
+TimeCreated,EventId,Level,Provider,Channel,Computer,UserName,SubjectUserName,SubjectDomainName,TargetUserName,TargetDomainName,LogonType,ProcessId,ThreadId,IpAddress,IpPort,WorkstationName,Description
+2026-06-14 07:02:18,4624,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,SIDDHARTH-PC$,,Siddharth,SIDDHARTH-PC,2,,,,,-,Logon successful - Interactive
+2026-06-14 07:02:18,4672,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,Siddharth,SIDDHARTH-PC,,,,,,,,-,Special privileges assigned to new logon
+2026-06-14 07:15:44,4648,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,Siddharth,,3,,,,,-,Explicit credential logon
+2026-06-14 08:30:12,4624,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,SIDDHARTH-PC$,,Siddharth,SIDDHARTH-PC,10,,,,,-,Logon successful - RemoteInteractive
+2026-06-14 09:00:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x4A8,0x2FC,,,-,Process created: C:\Program Files\Google\Chrome\chrome.exe
+2026-06-14 09:01:14,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x4B0,0x300,,,-,Process created: C:\Program Files\Slack\slack.exe
+2026-06-14 09:05:30,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x4C2,0x310,,,-,Process created: C:\Program Files\Microsoft VS Code\Code.exe
+2026-06-14 12:30:00,4634,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,,,Siddharth,SIDDHARTH-PC,2,,,,,-,Logoff
+2026-06-14 12:31:15,4624,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,SIDDHARTH-PC$,,Siddharth,SIDDHARTH-PC,2,,,,,-,Logon successful - Interactive
+2026-06-14 14:00:22,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x5A4,0x3A0,,,-,Process created: C:\Windows\System32\cmd.exe
+2026-06-14 14:00:23,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x5A5,0x3A1,,,-,Process created: C:\Windows\System32\xcopy.exe /S C:\Users\Siddharth\Documents\CloudNine_Projects\ F:\ /Y
+2026-06-14 14:02:47,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x5A6,0x3A2,,,-,Process created: C:\Windows\System32\xcopy.exe /S C:\Users\Siddharth\Documents\Finance_Reports\ F:\ /Y
+2026-06-14 14:05:10,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x5B0,0x3B0,,,-,Process created: C:\Windows\System32\xcopy.exe /S C:\Users\Siddharth\Desktop\Personal\ F:\ /Y
+2026-06-14 14:08:00,4663,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x5A4,,,,-,Object access: F:\CloudNine_Projects\ (Write - USB drive EV-0012 mapped as F:)
+2026-06-14 15:30:00,4624,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,SIDDHARTH-PC$,,Siddharth,SIDDHARTH-PC,10,,,192.168.1.45,54221,UNKNOWN-HOST,Logon - RemoteInteractive from 192.168.1.45
+2026-06-14 15:30:01,4672,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,Siddharth,SIDDHARTH-PC,,,,,,,,-,Special privileges assigned - admin
+2026-06-14 15:30:05,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6A0,,,,-,Process created: C:\Windows\System32\whoami.exe
+2026-06-14 15:30:08,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6A2,,,,-,Process created: C:\Windows\System32\ipconfig.exe /all
+2026-06-14 15:30:15,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6A4,,,,-,Process created: C:\Windows\System32\net.exe user Siddharth
+2026-06-14 15:31:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6B0,,,,-,Process created: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -NoProfile
+2026-06-14 15:31:05,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6B1,,,,-,Process created: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -c "Get-ChildItem C:\Users\Siddharth\Documents -Recurse | Select-Object FullName,LastWriteTime"
+2026-06-14 15:32:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6C0,,,,-,Process created: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -c "Compress-Archive -Path C:\Users\Siddharth\Documents\Finance_Reports -DestinationPath C:\Temp\FR_backup.zip"
+2026-06-14 15:33:10,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x6D0,,,,-,Process created: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -c "Copy-Item C:\Temp\FR_backup.zip F:\"
+2026-06-14 15:34:00,4634,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,,,Siddharth,SIDDHARTH-PC,10,,,,,-,Logoff - RemoteInteractive session from 192.168.1.45
+2026-06-14 17:00:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x7A0,,,,-,Process created: C:\Program Files\Zoom\bin\Zoom.exe
+2026-06-14 17:45:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x7B0,,,,-,Process created: C:\Program Files\Google\Chrome\chrome.exe https://mail.google.com
+2026-06-14 18:00:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x7C0,,,,-,Process created: C:\Windows\System32\mspaint.exe
+2026-06-14 19:15:30,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8A0,,,,-,Process created: C:\Windows\System32\notepad.exe C:\Users\Siddharth\Desktop\notes.txt
+2026-06-14 19:20:00,4688,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8B0,,,,-,Process created: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -c "Remove-Item C:\Temp\FR_backup.zip -Force"
+2026-06-14 19:22:15,4656,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8C0,,,,-,Handle to object requested: C:\Users\Siddharth\Documents\Finance_Reports\Q1_Audit_Internal_DRAFT.xlsx (Delete access)
+2026-06-14 19:22:18,4660,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8C0,,,,-,Object deleted: C:\Users\Siddharth\Documents\Finance_Reports\Q1_Audit_Internal_DRAFT.xlsx
+2026-06-14 19:22:22,4660,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8C0,,,,-,Object deleted: C:\Users\Siddharth\Documents\Finance_Reports\Discrepancy_Notes_June.docx
+2026-06-14 19:22:25,4660,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,0x8C0,,,,-,Object deleted: C:\Users\Siddharth\Documents\Finance_Reports\Whistleblower_Draft_Letter.docx
+2026-06-14 19:25:00,4634,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,SYSTEM,,,Siddharth,SIDDHARTH-PC,2,,,,,-,Logoff - system lock (manual)
+2026-06-14 19:25:01,4800,Information,Microsoft-Windows-Security-Auditing,Security,SIDDHARTH-PC,Siddharth,Siddharth,SIDDHARTH-PC,,,,,,,,-,Workstation locked

@@ -1,0 +1,637 @@
+
+
+ Operation Ember Glass – Phase 2 Answers
+
+Question 1: What is the estimated Time of Death (TOD)?
+
+Answer:
+
+The estimated Time of Death is 20:30 IST – 22:00 IST.
+
+The estimate is based on rigor mortis, livor mortis, body temperature, stomach contents, and the Henssge nomogram.
+
+Where to find it:
+
+* `03_Autopsy/ME-2026-0614-001_Autopsy_Report.txt`
+* Section E – Time of Death Estimate 
+
+---
+
+Question 2: Who first discovered the body, what was their relation, and when did they call emergency services?
+
+Answer:
+
+Daniel Fernandes discovered the victim.
+
+Relationship: Neighbour (Flat 7D)
+
+Emergency call placed at 22:31:07 IST.
+
+Where to find it:
+
+* `01_Incident_Report/IR-2026-06140001_CAD_Dispatch_Log.txt`
+* Caller Statement
+* Dispatch Notes 
+
+---
+
+Question 3: According to Google Location History and Wi-Fi logs, what time did the victim return home?
+
+Answer:
+
+The victim returned home at approximately 18:15 IST.
+
+The phone connected to the apartment Wi-Fi at 18:15:00 IST.
+
+Where to find it:
+
+* `MF-Victim_Device_Extract.txt`
+* Section 5 (Location History & Wi-Fi) 
+
+---
+
+ Network & Router Analysis
+
+---
+
+Question 4: What are the MAC address, hostname, and IP of the unknown wireless client?
+
+Answer:
+
+MAC Address:
+
+```
+D4:3A:2C:99:A1:EE
+```
+
+Hostname:
+
+```
+UNKNOWN-DEVICE
+```
+
+IP Address:
+
+```
+192.168.1.45
+```
+
+Where to find it:
+
+`Router_Syslogs.txt`
+
+Section 1 – DHCP Active Leases 
+
+---
+
+Question 5: What was the exact connection window of the unknown device?
+
+Answer:
+
+Association
+
+```
+20:01:45
+```
+
+DHCP Lease
+
+```
+20:02:15
+```
+
+Disassociation
+
+```
+20:35:12
+```
+
+DHCP Release
+
+```
+20:35:15
+```
+
+Where to find it:
+
+`Router_Syslogs.txt`
+
+Section 2 – Router Syslog 
+
+---
+
+Question 6: Which DNS requests indicate cloud or financial activity?
+
+Answer:
+
+The unknown device queried:
+
+* github.com
+* etherscan.io
+* api.etherscan.io
+* login.live.com
+* portal.azure.com
+* onedrive.live.com
+* google.com
+
+Cloud-related:
+
+* login.live.com
+* portal.azure.com
+* onedrive.live.com
+
+Financial/Crypto:
+
+* etherscan.io
+* api.etherscan.io
+
+Where to find it:
+
+`Router_Syslogs.txt`
+
+Section 3 – DNS Logs 
+
+---
+
+Question 7: What router event enabled Remote Desktop?
+
+Answer:
+
+At 20:05:12 IST the router created a UPnP RDP Port Mapping.
+
+External Port
+
+```
+33890
+```
+
+Internal Port
+
+```
+3389
+```
+
+Destination
+
+```
+192.168.1.100
+```
+
+Where to find it:
+
+`Router_Syslogs.txt`
+
+Section 2 – Router Syslog 
+
+---
+
+ Windows Host Investigation
+
+---
+
+Question 8: At what time did the RDP session log in successfully?
+
+Answer:
+
+Successful RDP Logon
+
+```
+2026-06-14 12:31:15
+```
+
+Source IP
+
+Obtain from Event ID 4624 (Logon Type 10).
+
+Where to find it
+
+`Security_evtx_export.csv`
+
+Tool
+
+* Hayabusa
+* Chainsaw
+* Event Viewer
+
+---
+
+Question 9: When was the workstation locked?
+
+Answer:
+
+Search for
+
+```
+Event ID 4800
+```
+
+This indicates when the workstation was manually locked.
+
+Where
+
+`Security_evtx_export.csv`
+
+---
+
+Question 10: What commands were executed?
+
+Answer:
+
+```
+xcopy.exe
+```
+
+Copying
+
+```
+C:\Users\Siddharth\Documents\CloudNine_Projects\
+```
+
+to
+
+```
+F:\
+```
+
+Where
+
+Security Event ID
+
+```
+4688
+```
+
+---
+
+Question 11: Which administrative utilities were executed?
+
+Answer:
+
+Look for:
+
+* whoami
+* ipconfig
+* net
+
+These are process creation events.
+
+Where
+
+* Security.evtx
+* Sysmon.evtx
+
+Search
+
+```
+4688
+```
+
+or
+
+```
+Sysmon Event ID 1
+```
+
+---
+
+Question 12: PowerShell archive and exfiltration
+
+Answer
+
+Find the PowerShell command creating the archive.
+
+Identify
+
+* Archive filename
+* Local path
+* Destination path
+* Delete command
+
+Where
+
+PowerShell Operational Log
+
+Sysmon
+
+Security Logs
+
+---
+
+Question 13: Which files were deleted?
+
+Answer
+
+Find the deletion event at
+
+```
+19:22:15
+```
+
+Determine
+
+* Deleted filenames
+* User account
+* Process used
+
+Where
+
+* Security.evtx
+* Sysmon.evtx
+
+---
+
+ Browser & OSINT
+
+---
+
+Question 14: Which searches indicate financial fraud?
+
+Answer
+
+Victim researched
+
+* blockchain fraud
+* Etherscan wallets
+* transaction tracing
+* whistleblower protection
+
+Visited
+
+Government reporting portal after searching.
+
+Downloaded PDFs relating to fraud reporting.
+
+Where
+
+Chrome History
+
+Browser Downloads
+
+---
+
+Question 15: Which wallet and transaction were investigated?
+
+Answer
+
+Wallet
+
+```
+0x3C44cDdDb6a900fa2b585dd299e03d12FA4293BC
+```
+
+Transaction
+
+```
+0x4f5e6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f
+```
+
+Where
+
+Browser History
+
+Financial Records 
+
+---
+
+Question 16: What financial crime was the victim exposing?
+
+Answer
+
+The victim planned to report payroll embezzlement involving company funds being diverted through the operations wallet.
+
+The victim created a physical USB backup to preserve evidence.
+
+Where
+
+`OSINT_Data_Export.txt`
+
+Reddit Posts 
+
+---
+
+ Financial Investigation
+
+---
+
+Question 17: Describe the blockchain transaction.
+
+Answer
+
+Time
+
+```
+19:12:15
+```
+
+Amount
+
+```
+12.5 ETH
+```
+
+Sender
+
+```
+0x9f7b...
+```
+
+Receiver
+
+```
+Victim Wallet
+```
+
+Origin Wallet Owner
+
+```
+CloudNine Systems Operations Wallet
+Authorized Controller:
+Vikram Sinha
+```
+
+Where
+
+`Financial_Transactions.txt` 
+
+---
+
+Question 18: What happened at 19:28:10?
+
+Answer
+
+Victim transferred
+
+```
+12.0 ETH
+```
+
+to
+
+```
+Personal Cold Storage Wallet
+```
+
+This appears to be an attempt to secure evidence/assets.
+
+Where
+
+`Financial_Transactions.txt` 
+
+---
+
+ CCTV & Physical Evidence
+
+---
+
+Question 19: Describe Visitor 1.
+
+Answer
+
+Appearance
+
+Dark hoodie
+
+Blue cap
+
+Entry
+
+```
+19:48:02
+```
+
+Exit
+
+```
+20:42:15
+```
+
+Item carried
+
+Small blue USB drive or pouch.
+
+Where
+
+`CCTV_Security_Logs.txt` 
+
+---
+
+Question 20: Describe Visitor 2.
+
+Answer
+
+Name
+
+Vikram Sinha
+
+Vehicle
+
+Silver Hyundai Verna
+
+Entry
+
+```
+20:02:10
+```
+
+Exit
+
+```
+20:35:40
+```
+
+Where
+
+`CCTV_Security_Logs.txt` 
+
+---
+
+Question 21: Which visitor carried the unknown Wi-Fi device?
+
+Answer
+
+The unknown device was active from 20:01:45 to 20:35:15, matching Vikram Sinha's time inside Flat 7C much more closely than the hooded visitor's overall timeline.
+
+Where
+
+* `Router_Syslogs.txt`
+* `CCTV_Security_Logs.txt`  
+
+---
+
+Question 22: What Bluetooth device paired with the victim's phone?
+
+Answer
+
+Device
+
+```
+Burner_BT
+```
+
+MAC Address
+
+```
+D4:3A:2C:99:A1:EE
+```
+
+This matches the unknown Wi-Fi device.
+
+Where
+
+`MF-Victim_Device_Extract.txt`
+
+Bluetooth History 
+
+---
+
+Question 23: What weapon caused the injuries?
+
+Answer
+
+Single-edged knife
+
+Blade Width
+
+```
+2.5–3 cm
+```
+
+Blade Length
+
+```
+At least 12.5 cm
+```
+
+Matches evidence item
+
+```
+EV-2026-0614-0001
+```
+
+Kitchen knife recovered from the crime scene.
+
+Where
+
+* Autopsy Report
+* Evidence Inventory  
+
+---
+
+Question 24: What forensic evidence was found on the second glass?
+
+Answer
+
+The second glass tested Luminol positive on its exterior base.
+
+This suggests someone attempted to rinse or wipe away biological evidence during cleanup.
+
+Where
+
+`CS-Evidence_Inventory.txt`
+
+Evidence Item
+
+```
+EV-2026-0614-0016
+```
+

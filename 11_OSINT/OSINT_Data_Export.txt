@@ -1,0 +1,32 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+Raw OSINT Profile Export — Social Media, Forums & Public Comments
+Target Account: tech_ninja_95 (Linked to victim) | Secondary: v_sinha_coo (Linked to suspect)
+
+================================================================================
+SECTION 1 — GITHUB PROFILE ACTIVITY (Public Feed)
+================================================================================
+Username: `siddharth-architect`
+Public Repositories:
+- `automated-payroll-reconciler` (Created: June 05, 2026)
+  - Description: "Script to cross-reference payroll database allocations with blockchain transactions."
+  - Recent Commit: "Fixed parsing of gas fee anomalies." (June 12, 22:30 IST)
+- `ledger-monitor` (Created: June 08, 2026)
+  - Recent Commit: "Add multi-sig validation checker." (June 13, 14:15 IST)
+
+================================================================================
+SECTION 2 — TWITTER / X HISTORY (Public Timeline)
+================================================================================
+Handle: `@SiddharthM95`
+- Tweet (2026-06-11 18:30 IST): "Working on an architecture audit. Amazing how some people think smart contracts are completely anonymous. Blockchain leaves receipts. Always."
+- Tweet (2026-06-12 11:22 IST): "If you notice something wrong, you report it. Career risks are worth the peace of mind. #Integrity"
+- Handle: `@VSinha_COO`
+- Reply (2026-06-11 19:15 IST): "@SiddharthM95 Focus on delivery schedules rather than exploring transaction ledgers that don't concern you."
+
+================================================================================
+SECTION 3 — REDDIT ACTIVITY
+================================================================================
+Username: `u/tech_ninja_95` (Verified email: `siddharth.mehrotra95@gmail.com`)
+Recent Posts & Comments:
+- Comment in r/india (2026-06-12): "My manager has been routing company funds to a dummy shell vendor using our operations wallet, thinking the auditor won't catch it because of how our payout cycle is structured. I mapped the transactions on-chain. Planning to report to the board this Monday."
+- Post in r/legaladviceindia (2026-06-13): "If I have evidence of financial embezzlement by my company's COO, but the IT department locks my work laptop, what is the best way to secure the evidence? I've copied raw database logs to a physical USB drive. Can I face prosecution for taking data off-site if I am whistleblowing?"
+  - Top Reply: "Keep a physical copy off-site, and make sure to file directly with SEBI SCORES before revealing anything to the company board. This establishes whistleblower protection status immediately."

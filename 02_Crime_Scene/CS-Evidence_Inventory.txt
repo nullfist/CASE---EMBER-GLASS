@@ -1,0 +1,224 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+
+================================================================================
+LAKESHORE CITY POLICE — CRIME SCENE EVIDENCE INVENTORY
+================================================================================
+Case No.        : CID-2026-0614-001
+Scene Address   : Flat 7C, Meridian Heights, 88 Crosswind Avenue, Lakeshore City
+Date/Time Start : 2026-06-14 23:45 IST
+Date/Time End   : 2026-06-15 04:15 IST
+Lead CSI        : Sr. CSI Kiran Mehta (Badge CSI-0031)
+Assistant CSI   : CSI Tech Divya Pillai (Badge CSI-0058)
+================================================================================
+
+ITEM LOG
+--------
+
+EV-2026-0614-0001
+  Description  : Kitchen knife — stainless steel, blade ~18cm, partial wooden handle
+  Location     : Living room floor, 0.8m south of body, blade facing south
+  Condition    : Blood on blade and lower handle. Grip area smudged.
+  Collected by : Mehta
+  Time         : 00:12 IST Jun15
+  Packaging    : Brown paper bag, sealed, labeled
+
+EV-2026-0614-0002
+  Description  : Swab — blood pool sample, living room (Location A)
+  Location     : 0.3m east of body, largest pool
+  Collected by : Mehta
+  Time         : 00:18 IST
+  Packaging    : Swab tube, refrigerated transport
+
+EV-2026-0614-0003
+  Description  : Swab — blood transfer on coffee table edge
+  Location     : Coffee table, south face
+  Collected by : Mehta
+  Time         : 00:20 IST
+
+EV-2026-0614-0004
+  Description  : Swab — blood smear on wall (west wall, 1.1m height)
+  Collected by : Mehta
+  Time         : 00:22 IST
+
+EV-2026-0614-0005
+  Description  : Fingerprint lift — gel lift, coffee table glass top
+  Notes        : 3 latent prints recovered. Print quality: 2 good, 1 partial.
+  Collected by : Pillai
+  Time         : 00:45 IST
+
+EV-2026-0614-0006
+  Description  : Fingerprint lift — front door interior knob
+  Notes        : 2 prints — overlapping
+  Collected by : Pillai
+  Time         : 00:48 IST
+
+EV-2026-0614-0007
+  Description  : Fingerprint lift — kitchen counter (black granite, near sink)
+  Notes        : 1 full palm print, faint reddish residue
+  Collected by : Pillai
+  Time         : 00:52 IST
+
+EV-2026-0614-0008
+  Description  : Footwear impression — gelatin lift, kitchen tile (near fridge)
+  Notes        : Full right shoe impression, blood transfer, wavy horizontal tread pattern
+  Collected by : Pillai
+  Time         : 01:05 IST
+
+EV-2026-0614-0009
+  Description  : Footwear impression — EDSA lift, entry hallway tile
+  Notes        : Partial impression, same tread pattern as EV-0008
+  Collected by : Pillai
+  Time         : 01:08 IST
+
+EV-2026-0614-0010
+  Description  : Victim's mobile phone — Samsung Galaxy S24 Ultra
+  Notes        : Found on coffee table. Screen cracked (lower right corner). Power on,
+                 locked. Placed immediately in Faraday bag.
+  IMEI         : [To be confirmed by extraction — sticker partially scratched]
+  Collected by : Mehta
+  Time         : 23:55 IST Jun14
+  Packaging    : Anti-static Faraday bag, sealed
+
+EV-2026-0614-0011
+  Description  : Victim's laptop — Lenovo ThinkPad X1 Carbon (Gen 11)
+  Notes        : Open on desk (home office area, bedroom). Screen on — lock screen
+                 displayed. Lid partially closed when first seen.
+  Serial       : PF3XNJD2
+  Collected by : Mehta
+  Time         : 00:05 IST Jun15
+  Packaging    : Anti-static bag, rigid box
+
+EV-2026-0614-0012
+  Description  : USB flash drive — SanDisk Cruzer Blade 32GB, blue
+  Notes        : Found in victim's laptop USB-A port (partially inserted)
+  Serial/ID    : 4C531001590831117182
+  Collected by : Mehta
+  Time         : 00:07 IST (removed from laptop before laptop bagged)
+  Packaging    : Small evidence bag
+
+EV-2026-0614-0013
+  Description  : Victim's wallet — brown leather bifold
+  Notes        : Found in victim's left trouser pocket. Contents: Aadhaar card
+                 (Siddharth Mehrotra, DOB 12-Mar-1995), PAN card, HDFC Debit card,
+                 SBI Credit card, ₹2,300 cash (5×₹200 + 3×₹100)
+  Collected by : ME (on body)
+  Time         : 02:30 IST Jun15
+
+EV-2026-0614-0014
+  Description  : Victim's house keys — keyring with 3 keys + Meridian Heights access fob
+  Notes        : Found on kitchen counter near sink
+  Collected by : Mehta
+  Time         : 01:30 IST
+
+EV-2026-0614-0015
+  Description  : Glass tumbler — clear glass, 300mL, Johnnie Walker branded
+  Notes        : On coffee table, 40cm from body. ~30mL amber liquid (whisky?) remaining.
+                 No visible blood. 2 fingerprint lifts taken (see FP log).
+  Collected by : Mehta
+  Time         : 01:15 IST
+
+EV-2026-0614-0016
+  Description  : Second glass tumbler — identical to EV-0015
+  Notes        : On kitchen counter, near sink. Empty. Wet interior — recently rinsed?
+                 Luminol positive on exterior base.
+  Collected by : Mehta
+  Time         : 01:20 IST
+
+EV-2026-0614-0017
+  Description  : Sub-nail biological material — victim right hand (index + middle finger)
+  Notes        : Reddish-brown, 2–3mg material. Collected by ME pre-transport.
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:15 IST
+
+EV-2026-0614-0018
+  Description  : Sub-nail biological material — victim left hand
+  Notes        : Minimal material. Collected by ME pre-transport.
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:16 IST
+
+EV-2026-0614-0019
+  Description  : Hair — 2 shafts recovered from victim's right forearm
+  Notes        : Brown, ~6cm, no follicular tag
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:18 IST
+
+EV-2026-0614-0020
+  Description  : Hair — 1 shaft recovered from sofa (left cushion)
+  Notes        : Black, ~22cm, possible female profile. No tag.
+  Collected by : Pillai
+  Time         : 02:00 IST
+
+EV-2026-0614-0021
+  Description  : Fiber — blue synthetic fiber from victim's shirt collar
+  Notes        : ~1.5cm, vivid electric blue, synthetic texture
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:20 IST
+
+EV-2026-0614-0022
+  Description  : Victim's shirt — grey polo shirt, cut by ME
+  Notes        : Three incised wounds visible. Heavy blood saturation front panel.
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:35 IST
+
+EV-2026-0614-0023
+  Description  : Victim's trousers — dark blue chinos
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:36 IST
+
+EV-2026-0614-0024
+  Description  : Cigarette butt — partially smoked, filter present
+  Location     : Flat 7C balcony, near railing (ashtray was also on balcony — 1 old butt
+                 already inside ashtray, this one on tile floor beside it)
+  Notes        : Possible saliva — DNA swab taken separately
+  Collected by : Pillai
+  Time         : 02:45 IST
+  Packaging    : Paper envelope, sealed
+
+EV-2026-0614-0025
+  Description  : Balcony ashtray contents — 1 old butt (compare to EV-0024)
+  Collected by : Pillai
+  Time         : 02:46 IST
+
+EV-2026-0614-0026
+  Description  : Router — TP-Link Archer AX55 (victim's home Wi-Fi)
+  Notes        : Located in living room on bookshelf. Seized per digital evidence protocol.
+                 MAC on device label: A4:C3:F0:85:2D:11
+  Collected by : Det. Iyer (with Mehta assistance)
+  Time         : 01:00 IST Jun15
+  Packaging    : Anti-static bag
+
+EV-2026-0614-0027
+  Description  : External hard drive — WD My Passport 2TB, black
+  Notes        : Connected to victim's laptop via USB-C. Unplugged before laptop bagged.
+  Serial       : WX22D23F9847
+  Collected by : Mehta
+  Time         : 00:08 IST Jun15
+
+EV-2026-0614-0028
+  Description  : Handwritten note — A5 size, ruled paper
+  Notes        : Found on victim's desk beside laptop. Content: series of numbers/words —
+                 photographed in situ before collection. Appears to be login credentials
+                 or account numbers. Contents not interpreted at scene.
+  Collected by : Mehta
+  Time         : 00:10 IST
+
+EV-2026-0614-0029
+  Description  : Receipt — ATM receipt, crumpled, from victim's trouser pocket
+  Notes        : Bank: ICICI. Branch: Sector 14 ATM. Amount: ₹10,000 withdrawal.
+                 Date on receipt: 2026-06-14. Time: 18:47 IST.
+  Collected by : ME Dr. Ananya Kapoor
+  Time         : 02:38 IST
+
+EV-2026-0614-0030
+  Description  : Swab — kitchen sink drain (luminol positive)
+  Collected by : Pillai
+  Time         : 01:40 IST
+
+================================================================================
+NOTES:
+- Total items collected: 30
+- All items transported to LCFS Lab by PC Kumar (Badge PD-2241) at 05:30 IST Jun15
+- All seals verified intact on arrival by LCFS Intake Officer J. Bhatt
+================================================================================
+
+END — EVIDENCE INVENTORY — CID-2026-0614-001

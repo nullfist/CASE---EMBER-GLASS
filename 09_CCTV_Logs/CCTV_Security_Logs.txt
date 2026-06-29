@@ -1,0 +1,35 @@
+DISCLAIMER: Entirely fictional — created for DFIR training purposes only.
+Raw CCTV Camera Logs — Meridian Heights Building Security System
+Timeframe: 2026-06-14 (19:00 to 22:30 IST) | Host timezone: IST
+Camera Locations: Main Gate, Lobby/Elevators, 7th Floor West Wing Corridor
+
+================================================================================
+SECTION 1 — MERIDIAN HEIGHTS CCTV LOGS (2026-06-14)
+================================================================================
+Timestamp (IST),Camera ID,Location,Event Description,Metadata
+2026-06-14 18:14:48,CAM-01,Main Entrance Gate,Vehicular Entry - White Honda City (KA-03-MD-9912),Driver: Siddharth Mehrotra (Verified access fob)
+2026-06-14 18:15:30,CAM-02,Ground Floor Lobby,Subject Siddharth Mehrotra enters lobby,Carrying laptop bag, grey polo shirt
+2026-06-14 18:16:02,CAM-03,Elevator A Interior,Subject Siddharth Mehrotra boards,Exits on 7th floor
+2026-06-14 18:16:45,CAM-07,7th Floor Corridor,Subject Siddharth Mehrotra enters Flat 7C,Using physical key
+2026-06-14 19:42:15,CAM-01,Main Entrance Gate,Pedestrian Entry - Male subject,Wearing dark hoodie / blue cap. Head down. Fails to check in with security. Walks past guard.
+2026-06-14 19:43:30,CAM-02,Ground Floor Lobby,Subject in dark hoodie enters lobby,Takes stairs (avoids elevator)
+2026-06-14 19:47:12,CAM-07,7th Floor Corridor,Subject in dark hoodie appears in stairwell exit,Walks toward Flat 7C. Knocks on door.
+2026-06-14 19:48:02,CAM-07,7th Floor Corridor,Door of Flat 7C opens. Subject in dark hoodie enters.,Host: Siddharth Mehrotra.
+2026-06-14 19:58:30,CAM-01,Main Entrance Gate,Vehicular Entry - Silver Hyundai Verna (KA-51-MM-4423),Driver check-in: Vikram Sinha (Flat 7C visitor, authorized visitor list)
+2026-06-14 20:00:15,CAM-02,Ground Floor Lobby,Subject Vikram Sinha enters lobby,Wearing navy blazer / light shirt.
+2026-06-14 20:00:45,CAM-03,Elevator A Interior,Subject Vikram Sinha boards elevator,Exits on 7th floor
+2026-06-14 20:01:25,CAM-07,7th Floor Corridor,Subject Vikram Sinha arrives outside Flat 7C. Knocks on door.,Stands in hallway.
+2026-06-14 20:02:10,CAM-07,7th Floor Corridor,Door of Flat 7C opens. Vikram Sinha enters.,Siddharth Mehrotra seen opening door.
+2026-06-14 20:35:40,CAM-07,7th Floor Corridor,Door of Flat 7C opens. Subject Vikram Sinha exits.,Subject appears flustered. Adjusting cuffs. Walks quickly toward elevator.
+2026-06-14 20:36:20,CAM-03,Elevator A Interior,Subject Vikram Sinha boards elevator,Tapping foot. Looking at watch.
+2026-06-14 20:37:10,CAM-02,Ground Floor Lobby,Subject Vikram Sinha exits lobby,Walks toward parking lot.
+2026-06-14 20:38:02,CAM-01,Main Entrance Gate,Vehicular Exit - Silver Hyundai Verna (KA-51-MM-4423),Driver: Vikram Sinha
+2026-06-14 20:42:15,CAM-07,7th Floor Corridor,Subject in dark hoodie exits Flat 7C.,Walks toward stairwell. Carrying a small blue object in right hand (looks like USB drive or small pouch).
+2026-06-14 20:43:55,CAM-02,Ground Floor Lobby,Subject in dark hoodie exits stairwell,Walks quickly through lobby side door.
+2026-06-14 20:45:10,CAM-01,Main Entrance Gate,Pedestrian Exit - Subject in dark hoodie,Walks past gate quickly. Walks west on Crosswind Avenue.
+2026-06-14 22:28:15,CAM-07,7th Floor Corridor,Subject Daniel Fernandes exits Flat 7D,Walks to Flat 7C. Knocks on door.
+2026-06-14 22:29:45,CAM-07,7th Floor Corridor,Daniel Fernandes pushes door open slightly,Stands at threshold. Looks back in alarm.
+2026-06-14 22:31:07,CAM-07,7th Floor Corridor,Daniel Fernandes makes mobile call (holding phone to ear),Pacing in corridor.
+2026-06-14 22:47:20,CAM-07,7th Floor Corridor,Police officers (Kumar/Ahuja) arrive,Corridor sealed.
+================================================================================
+Note: Resolution on Corridor CAM-07 is 1080p, but lighting is warm/dim. Details on faces under hoodies are obscured.

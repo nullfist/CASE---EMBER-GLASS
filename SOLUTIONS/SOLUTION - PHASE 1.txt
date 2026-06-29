@@ -1,0 +1,300 @@
+Got it. You want it in the format you'd actually submit in a DFIR lab.
+
+---
+
+Operation Ember Glass – Phase 1 Answers
+
+##Question 1: What is the estimated Time of Death (TOD)?
+
+Answer:
+
+The estimated Time of Death is 20:30 IST to 22:00 IST.
+
+This is based on the Medical Examiner's findings, including rigor mortis, livor mortis, stomach contents, rectal temperature, and the Henssge nomogram.
+
+Where to find it:
+
+* `03_Autopsy/ME-2026-0614-001_Autopsy_Report.txt`
+* Section E – Time of Death Estimate 
+
+---
+
+##Question 2: Who first discovered the victim and what time did they call dispatch?
+
+Answer:
+
+The first person to discover the victim was Daniel Fernandes, the neighbour living in Flat 7D.
+
+He called emergency dispatch at 22:31:07 IST.
+
+Where to find it:
+
+* `01_Incident_Report/IR-2026-06140001_CAD_Dispatch_Log.txt`
+* Caller Statement
+* Dispatch Notes 
+
+---
+
+##Question 3: The RDP Session
+
+###a) At what time did the RDP session connect?
+
+Answer:
+
+The Remote Desktop session connected at 2026-06-14 12:31:15.
+
+Where to find it:
+
+* `Security_evtx_export.csv`
+
+Tool:
+
+* Hayabusa
+* Chainsaw
+* Event Viewer
+
+Search for:
+
+* Event ID 4624
+* Logon Type 10
+
+---
+
+###b) What IP address initiated the connection?
+
+Answer:
+
+Find the Source Network Address field in the Event ID 4624 log.
+
+Where to find it:
+
+* `Security_evtx_export.csv`
+
+Tool:
+
+* Hayabusa
+* Event Viewer
+
+---
+
+###c) What command-line process was executed after login?
+
+Answer:
+
+```
+C:\Windows\System32\xcopy.exe /S C:\Users\Siddharth\Documents\CloudNine_Projects\ F:\ /Y
+```
+
+Where to find it:
+
+`Security_evtx_export.csv`
+
+Search for:
+
+* Event ID 4688
+
+Tool
+
+Hayabusa
+
+Chainsaw
+
+---
+
+##Question 4: Wi-Fi Logins
+
+###a) What is the MAC address of the unknown device?
+
+Answer:
+
+```
+D4:3A:2C:99:A1:EE
+```
+
+Where to find it:
+
+`Router_Syslogs.txt`
+
+DHCP Lease Table
+
+
+
+---
+
+###b) What was its connection time?
+
+Answer:
+
+Association
+
+```
+20:01:45
+```
+
+DHCP Lease
+
+```
+20:02:15
+```
+
+Disassociation
+
+```
+20:35:12
+```
+
+DHCP Release
+
+```
+20:35:15
+```
+
+Where to find it
+
+`Router_Syslogs.txt`
+
+
+
+---
+
+##Question 5: Which browser searches indicate financial fraud?
+
+Answer:
+
+The victim investigated:
+
+* Etherscan Wallet Address
+* Ethereum Transaction Details
+* Cryptocurrency Wallet Audit
+
+These indicate the victim was tracing blockchain transactions related to suspected financial fraud.
+
+Where to find it
+
+`Chrome_History_export.csv`
+
+Tool
+
+* Hindsight
+* DB Browser for SQLite
+
+---
+
+##Question 6: Blockchain Audit Trail
+
+###a) What transactions occurred between 19:00 and 19:30?
+
+Answer
+
+19:12:15
+
+12.5 ETH
+
+From
+
+```
+0x9f7bC3D4e5F6a7B8C9d0E1F2a3B4C5D6E7F8a9B
+```
+
+To
+
+```
+0x3C44cDdDb6a900fa2b585dd299e03d12FA4293BC
+```
+
+---
+
+19:28:10
+
+12.0 ETH
+
+From
+
+Victim Wallet
+
+To
+
+```
+0x1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b
+```
+
+Where to find it
+
+`Financial_Transactions.txt`
+
+
+
+---
+
+###b) Who owns the wallets?
+
+Answer
+
+Origin Wallet
+
+CloudNine Systems Operations Wallet
+
+Authorized Controller
+
+Vikram Sinha
+
+Destination Wallet
+
+Victim's Personal Cold Storage Wallet
+
+Where to find it
+
+`Financial_Transactions.txt`
+
+Blockchain Metadata
+
+
+
+---
+
+##Question 7: CCTV Discrepancy
+
+Answer
+
+The unknown Wi-Fi device connected between approximately 20:02 and 20:35, which aligns closely with Vikram Sinha's visit to Flat 7C.
+
+This suggests the unknown device was present during Vikram's visit.
+
+Where to find it
+
+* `Router_Syslogs.txt`
+* `CCTV_Security_Logs.txt`
+
+ 
+
+---
+
+##Question 8: What files were deleted at 19:22:15 and under what user context?
+
+Answer
+
+This answer must be obtained from the Windows Security and Sysmon logs.
+
+Search for:
+
+* Event ID 4663
+* Event ID 4660
+* Event ID 4688
+* Sysmon Event ID 23 (if available)
+
+The exact filenames and user context are not present in the text files you've shown and require analysis of `Security_evtx_export.csv` and `Sysmon_evtx_export.csv` with Hayabusa or Chainsaw.
+
+Where to find it
+
+* `Security_evtx_export.csv`
+* `Sysmon_evtx_export.csv`
+
+Tool
+
+* Hayabusa
+* Chainsaw
+* Event Viewer
+
+---
+
+This is the format I'd recommend using for every phase of your DFIR labs: Question → Answer → Where to Find It → Tool to Use. It keeps the focus on the investigation while reinforcing which artifact and tool produced each finding.
